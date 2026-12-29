@@ -1,0 +1,6 @@
+{
+  "name": "Raksha",
+  "description": "Friendly voice-to-voice AI assistant that answers questions and executes mobile tasks hands-free with a smooth female voice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

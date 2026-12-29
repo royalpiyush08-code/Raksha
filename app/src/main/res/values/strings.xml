@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Raksha</string>
+    <string name="brand_title">RAKSHA</string>
+    <string name="brand_subtitle">VOICE AI COMPANION</string>
+
+    <!-- Navigation -->
+    <string name="nav_core">Core</string>
+    <string name="nav_history">History</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Voice</string>
+
+    <!-- Assistant states -->
+    <string name="state_idle">Tap orb or speak anytime</string>
+    <string name="state_listening">Listening to you…</string>
+    <string name="state_thinking">Thinking…</string>
+    <string name="state_speaking">Raksha is speaking…</string>
+    <string name="state_executing">Running mobile task…</string>
+    <string name="hands_free_label">Hands-Free</string>
+    <string name="hands_free_on">AUTO LOOP</string>
+    <string name="hands_free_off">TAP MODE</string>
+
+    <!-- Input & permissions -->
+    <string name="input_placeholder">Ask Raksha or give a command…</string>
+    <string name="cd_mic_button">Talk to Raksha</string>
+    <string name="cd_stop_button">Stop voice interaction</string>
+    <string name="cd_send_button">Send command</string>
+    <string name="cd_replay_voice">Speak reply aloud</string>
+    <string name="cd_raksha_orb">Raksha interactive voice orb</string>
+    <string name="cd_backdrop">Atmospheric orbital background</string>
+    <string name="mic_permission_title">Microphone Access Needed</string>
+    <string name="mic_permission_body">Allow microphone access so you can talk hands-free with Raksha, or type commands below anytime.</string>
+    <string name="mic_permission_grant">Enable Mic</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Welcome greeting -->
+    <string name="welcome_headline">Hi, I\'m Raksha</string>
+    <string name="welcome_subtitle">Your friendly voice assistant. Ask me anything or tell me what to do on your phone.</string>
+
+    <!-- History screen -->
+    <string name="history_title">Command Log</string>
+    <string name="history_empty_title">No conversations yet</string>
+    <string name="history_empty_body">Tap the orb on Core to start talking with Raksha. Every reply and phone action is logged here.</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_clear_confirm_title">Clear conversation history?</string>
+    <string name="history_clear_confirm_body">This removes saved chat turns and action logs from this device.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_actions">Actions</string>
+    <string name="filter_chats">Chats</string>
+
+    <!-- Tools screen -->
+    <string name="tools_title">Mobile Control</string>
+    <string name="tools_quick_controls">Device Controls</string>
+    <string name="tools_notes_title">Saved Notes</string>
+    <string name="tools_notes_empty">Say \"Take a note to…\" or tap + to save a quick note.</string>
+    <string name="tools_add_note">Add Note</string>
+    <string name="note_title_hint">Note title</string>
+    <string name="note_body_hint">Write details…</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Voice &amp; Persona</string>
+    <string name="settings_persona_header">Personality Style</string>
+    <string name="settings_language_header">Voice &amp; Reply Language</string>
+    <string name="settings_voice_header">Female Voice Profile</string>
+    <string name="settings_tuning_header">Smoothness Tuning</string>
+    <string name="settings_pitch">Voice Pitch</string>
+    <string name="settings_speed">Speaking Speed</string>
+    <string name="settings_test_voice">Test Raksha\'s Voice</string>
+    <string name="settings_hands_free_title">Hands-Free Auto Loop</string>
+    <string name="settings_hands_free_desc">Automatically listen again right after Raksha finishes speaking.</string>
+    <string name="settings_greeting_title">Spoken Welcome Greeting</string>
+    <string name="settings_greeting_desc">Greet warmly when opening the assistant.</string>
+    <string name="settings_ai_badge_title">Free Gemini AI Connected</string>
+    <string name="settings_ai_badge_desc">Powered by Firebase AI Logic with App Check. No API key setup required.</string>
+    <string name="settings_no_voices">Using default device speech voice.</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_copy">Copy text</string>
+    <string name="cd_share">Share</string>
+</resources>
