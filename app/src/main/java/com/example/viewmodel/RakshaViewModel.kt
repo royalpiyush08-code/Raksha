@@ -367,6 +367,9 @@ class RakshaViewModel(application: Application) : AndroidViewModel(application) 
                 val causeDetail = e.cause?.localizedMessage?.takeIf { it.isNotBlank() }
                 val primaryDetail = e.localizedMessage?.takeIf { it.isNotBlank() }
                 val msg = when {
+                    primaryDetail?.contains("Default FirebaseApp is not initialized", ignoreCase = true) == true ||
+                        causeDetail?.contains("Default FirebaseApp is not initialized", ignoreCase = true) == true ->
+                        "Firebase config (google-services.json) is missing in this APK build. Rebuild with app/google-services.json included."
                     causeDetail != null && (primaryDetail == null || primaryDetail == "Something unexpected happened.") ->
                         causeDetail
                     primaryDetail != null -> primaryDetail

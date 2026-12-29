@@ -35,8 +35,35 @@ jobs:
               -dname "CN=Android Debug,O=Android,C=US"
           fi
 
+      - name: Verify Firebase config (google-services.json)
+        env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          if [ ! -f app/google-services.json ] && [ -n "$GOOGLE_SERVICES_JSON" ]; then
+            printf '%s' "$GOOGLE_SERVICES_JSON" > app/google-services.json
+            echo "Restored app/google-services.json from GitHub Secret."
+          fi
+          if [ ! -f app/google-services.json ]; then
+            echo "::error::app/google-services.json is missing! Firebase AI will fail with 'Default FirebaseApp is not initialized'. Add app/google-services.json to the repo or set the GOOGLE_SERVICES_JSON secret in GitHub repo Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+          if ! grep -q "com.aistudio.raksha.qxkmpz" app/google-services.json; then
+            echo "::error::app/google-services.json does not contain package name com.aistudio.raksha.qxkmpz."
+            exit 1
+          fi
+          echo "Found valid app/google-services.json for com.aistudio.raksha.qxkmpz."
+
       - name: Build Debug APK
         run: gradle :app:assembleDebug --no-daemon
+
+      - name: Verify Firebase resources were bundled
+        run: |
+          VALUES_XML="app/build/generated/res/processDebugGoogleServices/values/values.xml"
+          if [ ! -f "$VALUES_XML" ] || ! grep -q "google_app_id" "$VALUES_XML"; then
+            echo "::error::Firebase google_app_id resource was not generated! Check google-services plugin output."
+            exit 1
+          fi
+          echo "Verified google_app_id is bundled into the APK."
 
       - name: Upload Raksha APK
         uses: actions/upload-artifact@v4
